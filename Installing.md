@@ -17,3 +17,6 @@
 #### 4. Then install:
 
 `sudo apt-get install scratux`
+
+
+**Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/v1.1/scratux_1.1.0_amd64.deb).
