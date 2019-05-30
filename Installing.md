@@ -1,4 +1,5 @@
 ## Ubuntu
+### PPA
 #### 1. Download and add the repository key: 
 
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 379CE192D401AB61`
@@ -18,5 +19,5 @@
 
 `sudo apt-get install scratux`
 
-
+### Alternative
 **Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/v1.1/scratux_1.1.0_amd64.deb).
