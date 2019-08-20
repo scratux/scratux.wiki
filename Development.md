@@ -2,7 +2,7 @@ Repositories
 ----
 Scratux is built using our custom forked repositories from the upstream [Scratch](https://github.com/LLK/) code. Here is a brief explanation about them:
 * [`scratux-gui`](https://github.com/scratux/scratux-gui)
- A set of React components that comprise the interface for creating and running Scratux. This repository is always up to date with its upstream [`scratch-gui`](https://github.com/LLK/scratch-gui) and we just replace the Scratch logo. It contains just one branch, the `scratch-desktop`.
+ The "web app". A set of React components that comprise the interface for creating and running Scratux. This repository is always up to date with its upstream [`scratch-gui`](https://github.com/LLK/scratch-gui) and we just replace the Scratch logo. It contains just one branch, the `scratch-desktop`.
 
 * [`scratux-desktop`](https://github.com/scratux/scratux-desktop)
 The [Electron](https://electronjs.org/) wrapper of `scratux-gui`. It uses [Electron Builder](https://github.com/electron-userland/electron-builder) to create the Linux binaries. Generally all the work of Scratux is done here. It contains the following branches:
@@ -33,7 +33,7 @@ $ ./fetch.sh
 
 ```sh
 $ cd src
-$ yarn start // or npm start
+$ npm start
 ```
 or build it by:
 
