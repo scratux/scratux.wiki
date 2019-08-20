@@ -14,24 +14,19 @@ The [Electron](https://electronjs.org/) wrapper of `scratux-gui`. It uses [Elect
 Translation of Scratux is managed here. This repository collects translations submitted to the Scratux projects on POEditor platform. **Please do not submit PRs. If you would like to contribute translations, please sign up to translate on POEditor at https://poeditor.com/join/project/ONVBkRVtur**
 
 * [`scratux.github.io`](https://github.com/scratux/scratux.github.io) <br>
-This repository contains the source code of the [scratux.org website](https://scratux.org).
+This repository contains the source code of the [scratux.org website](https://scratux.org). The website uses [Jekyll](https://jekyllrb.com/), a static website engine that compiles the jekyll template into a static html website.
 
-
-## Build process
-
-The website uses [Jekyll](https://jekyllrb.com/), a static website engine that compiles
-the jekyll template into a static html website.
 
 Get Started
 ----
-First, download this branch and run the `fetch.sh` script. This will donwload our latest `scratch-desktop` and `scratch-gui` custom repositories and will initialize them.
+First, download this branch and run the `fetch.sh` script. This will donwload our latest `scratux-desktop`, `scratux-gui` and `scratux-i18n` repositories and will initialize them.
 
 ```sh
 $ git clone https://github.com/scratux/scratux.git
 $ cd scratux
 $ git checkout master
 $ chmod +x fetch.sh
-$ ./fetch.sh
+$ ./fetch.sh 
 ```
  
  Then you can run Scratux using `yarn` or `npm`:
@@ -43,6 +38,5 @@ $ yarn start // or npm start
 or build it by:
 
 ```sh
-$ cd src
-$ yarn run dist // or npm run dist
+./build.sh
 ```
