@@ -1,5 +1,4 @@
-## Raspberry Pi (Raspbian)
-### PPA
+### Via PPA
 #### 1. Download and add the repository key: 
 
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 379CE192D401AB61`
