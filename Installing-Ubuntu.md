@@ -1,4 +1,3 @@
-## Ubuntu
 ### PPA
 #### 1. Download and add the repository key: 
 
