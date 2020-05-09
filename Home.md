@@ -1,23 +1,24 @@
-### Welcome to the Scratux wiki!
+# Scratux 
+Scratux is a block-based visual programming language targeted primarily at children. Users can create projects using a block-like interface. With Scratux, you can program your own interactive stories, games, and animations — and share your creations with others in the online community.
 
-**Scratux** is a block-based visual programming language targeted primarily at children. Users can create projects using a block-like interface. With Scratux, you can program your own interactive stories, games, and animations — and share your creations with others in the online community.
+Basically Scratux is a simple project that aims to provide Free/Libre Open Source Linux binaries of Scratch Desktop. Since the official Scratch project does not provide binaries for Linux distributions, we created this project so you do not have to download + build from source. Just click and install it.
 
-Basically Scratux is a simple project that aims to provide Free/Libre Open Source Linux binaries of Scratch Desktop.
+Scratux is built-in different languages and is always based on the latest stable Scratch Desktop release. Currently it is fetching Scratch Desktop 3.10.2
 
-Since the official Scratch project does not provide binaries for Linux distributions, we created this project so you do not have to download + build from source. Just click and install it.
+![Screenshot](https://dashboard.snapcraft.io/site_media/appmedia/2020/03/window_OLzR3hd.png)
 
-Scratux is built-in different languages and is always based on the latest stable Scratch Desktop release. Currently it is fetching Scratch Desktop 3.5.1
-
-![Screenshot](https://res.cloudinary.com/canonical/image/fetch/q_auto,f_auto,w_1170/https://dashboard.snapcraft.io/site_media/appmedia/2019/05/window_OLzR3hd.png)
+Download/Install
+----
+[Download latest release from the official page](https://scratux.org/#download)
 
 Screenshots
 ----
-### Ubuntu 18.04
+### Ubuntu 20.04 / 18.04 / 16.04
 
-![Ubuntu](https://dashboard.snapcraft.io/site_media/appmedia/2020/03/Screenshot_from_2020-03-01_16-26-24.png)
+![Ubuntu](https://dashboard.snapcraft.io/site_media/appmedia/2020/05/scratux_ubuntu_2004_RPhn0Ev.png)
 
 ### Manjaro
-![Manjaro](https://dashboard.snapcraft.io/site_media/appmedia/2020/03/2.jpg)
+![Manjaro](https://dashboard.snapcraft.io/site_media/appmedia/2020/05/scratux_manjaro_SfK6wYb.png)
 
-### Fedora 30
-![Fedora](https://dashboard.snapcraft.io/site_media/appmedia/2020/03/3.jpg)
+### Fedora
+![Fedora](https://dashboard.snapcraft.io/site_media/appmedia/2020/05/fedora_scratux_dSrC33b.png)
