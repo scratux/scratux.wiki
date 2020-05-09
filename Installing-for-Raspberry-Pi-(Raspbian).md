@@ -16,4 +16,4 @@
 `sudo apt-get install scratux`
 
 ### Alternative
-**Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/v1.4/scratux_1.4.0_armv7l.deb).
+**Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/1.4.1/scratux_1.4.1_armv7l.deb).
