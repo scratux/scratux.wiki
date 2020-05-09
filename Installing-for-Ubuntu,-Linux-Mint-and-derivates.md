@@ -7,6 +7,7 @@
 
 |For this version:| Use this command:  |
 | ------------- | ------------- |
+| Ubuntu 20.04  | <code>echo "deb https://dl.bintray.com/scratux/stable focal main" &#124; sudo tee -a /etc/apt/sources.list</code> |
 | Ubuntu 18.04<br>Linux Mint 19.x   | <code>echo "deb https://dl.bintray.com/scratux/stable bionic main" &#124; sudo tee -a /etc/apt/sources.list</code> |
 | Ubuntu 16.04<br>Linux Mint 18.x   | <code>echo "deb https://dl.bintray.com/scratux/stable xenial main" &#124; sudo tee -a /etc/apt/sources.list</code>  |
 
@@ -19,4 +20,4 @@
 `sudo apt-get install scratux`
 
 ### Alternative
-**Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/v1.3/scratux_1.3.0_amd64.deb).
+**Having problems?** Alternatively, you can download directly the `.deb` package from [here](https://github.com/scratux/scratux/releases/download/v1.4/scratux_1.4.0_amd64.deb).
